@@ -1,0 +1,6 @@
+{
+  "name": "PJ Solutions",
+  "description": "Professional AI Software Solutions website with interactive AI consultant, service catalogs, and custom quote calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
